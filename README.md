@@ -2,6 +2,8 @@
 
 **Group mval: Din Vuckic & Mete Kabranlar.**
 
+**Group Pathways/Network: Sarya Eldeniz & George.** Start with the [repository guide](REPOSITORY_GUIDE.md); the work is in [Sarya_George/](Sarya_George/).
+
 **Start here: [our revised Topic C question, hypotheses and project plan](C_mutant_validation_DinMete/project_outlines/PROJECT_PLAN_mval.md).**
 
 For the practical sequence, required inputs and purpose of each analysis, follow the [step-by-step project workflow](C_mutant_validation_DinMete/project_outlines/PROJECT_WORKFLOW_mval.md).
