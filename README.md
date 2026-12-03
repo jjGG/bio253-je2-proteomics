@@ -1,4 +1,4 @@
-# Bio253 – *S. aureus* JE2 proteome & phosphoproteome: DIN Vuckics Repo Fork
+# Bio253 – *S. aureus* JE2 proteome & phosphoproteome: starter pack
 
 **Group mval: Din Vuckic & Mete Kabranlar.**
 
